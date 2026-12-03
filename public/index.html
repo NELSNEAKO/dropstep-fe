@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Drop Step | Authentic Original Sneakers</title>
+    <meta
+      name="description"
+      content="Drop Step sells 100% authentic, original branded sneakers and shoes for men and women. Shop running, basketball, lifestyle and casual pairs."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="shoe" viewBox="0 0 300 140">
+        <path
+          d="M22 98V66q0-12 12-13l34-3q26-3 42-22l12-9q12-6 18 6l8 18q18 24 66 30 56 6 70 24v2z"
+          fill="var(--c,#111)"
+        />
+        <path
+          d="M16 98h274q0 20-18 20H34q-18 0-18-20z"
+          fill="#fff"
+          stroke="#111"
+          stroke-width="2"
+        />
+        <path
+          d="M112 36l14 12M124 28l14 14M136 30l12 14M44 84q60 6 120-8"
+          stroke="#fff"
+          stroke-width="3"
+          stroke-linecap="round"
+          fill="none"
+          opacity=".85"
+        />
+      </symbol>
+      <symbol id="i-s" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="M20 20l-4-4" />
+      </symbol>
+      <symbol id="i-u" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21c1-5 15-5 16 0" />
+      </symbol>
+      <symbol id="i-b" viewBox="0 0 24 24">
+        <path d="M5 8h14l-1 12H6z" />
+        <path d="M9 8a3 3 0 016 0" />
+      </symbol>
+      <symbol id="i-h" viewBox="0 0 24 24">
+        <path
+          d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z"
+        />
+      </symbol>
+      <symbol id="i-m" viewBox="0 0 24 24">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </symbol>
+    </svg>
+
+    <div class="ann">
+      <b>Free shipping offers</b> · Exclusive sneaker releases · Limited-time
+      discounts
+    </div>
+    <header id="top">
+      <div class="wrap bar">
+        <a class="logo" href="#top" aria-label="Drop Step home"
+          ><i>DS</i>Drop Step</a
+        >
+        <nav id="nav" aria-label="Main">
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#shop" data-cat="">Shop All</a></li>
+            <li><a href="#shop" data-cat="men">Men</a></li>
+            <li><a href="#shop" data-cat="women">Women</a></li>
+            <li><a href="#new">New Arrivals</a></li>
+            <li><a href="#best">Best Sellers</a></li>
+            <li><a href="#shop" data-cat="sale">Sale</a></li>
+          </ul>
+        </nav>
+        <button class="ico" id="sbtn" aria-label="Search" aria-expanded="false">
+          <svg><use href="#i-s" /></svg>
+        </button>
+        <button
+          class="ico"
+          data-soon="Accounts arrive in the next build step"
+          aria-label="Account"
+        >
+          <svg><use href="#i-u" /></svg>
+        </button>
+        <button class="ico" id="cbtn" aria-label="Cart, 0 items">
+          <svg><use href="#i-b" /></svg><span class="badge" id="cc" hidden>0</span>
+        </button>
+        <button
+          class="ico menu"
+          id="mbtn"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <svg><use href="#i-m" /></svg>
+        </button>
+      </div>
+      <div id="sbar">
+        <div class="wrap">
+          <input
+            id="q"
+            type="search"
+            placeholder="Search by name or brand"
+            aria-label="Search products"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap hero">
+        <div>
+          <h1>STEP INTO AUTHENTICITY.</h1>
+          <p>
+            Discover original sneakers. Experience authentic style. Walk with
+            confidence.
+          </p>
+          <div class="cta">
+            <a class="btn p" href="#shop" data-cat="">Shop Now</a
+            ><a class="btn" href="#new">Explore New Arrivals</a>
+          </div>
+        </div>
+        <div>
+          <div class="stage">
+            <svg
+              viewBox="0 0 300 140"
+              role="img"
+              aria-label="Sneaker illustration"
+            >
+              <use href="#shoe" />
+            </svg>
+          </div>
+          <p class="note">
+            Illustration placeholder. Swap in product photography.
+          </p>
+        </div>
+      </div>
+
+      <section class="sec" aria-labelledby="h-cat">
+        <div class="wrap">
+          <h2 id="h-cat">Shop by category</h2>
+          <div class="cats" id="cats"></div>
+        </div>
+      </section>
+
+      <section class="sec" id="best">
+        <div class="wrap">
+          <div class="head">
+            <h2>Best sellers</h2>
+            <a class="more" href="#shop" data-cat="" data-sort="newest">Shop all →</a>
+          </div>
+          <div class="grid" id="g-best" aria-busy="true"></div>
+        </div>
+      </section>
+
+      <section class="sec" id="new">
+        <div class="wrap">
+          <h2>New arrivals</h2>
+          <div class="grid" id="g-new" aria-busy="true"></div>
+        </div>
+      </section>
+
+      <section class="sec" id="shop" aria-labelledby="h-shop">
+        <div class="wrap">
+          <div class="head">
+            <h2 id="h-shop">Shop all</h2>
+            <label class="sort"
+              ><span>Sort</span>
+              <select id="sort">
+                <option value="newest">Newest</option>
+                <option value="price_asc">Price: low to high</option>
+                <option value="price_desc">Price: high to low</option>
+              </select></label
+            >
+          </div>
+          <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+          <div class="status" id="status" hidden>
+            <span id="stx"></span><button data-clear>Clear filters</button>
+          </div>
+          <div class="grid" id="g-shop" aria-busy="true" aria-live="polite"></div>
+          <div class="loadmore"><button class="btn" id="more" hidden>Load more</button></div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="wrap">
+          <h2 class="t">Why shop with us</h2>
+          <div class="why">
+            <div>
+              <i></i>
+              <h3>100% authentic</h3>
+              <p>Original branded pairs only. No replicas.</p>
+            </div>
+            <div>
+              <i></i>
+              <h3>Quality guaranteed</h3>
+              <p>Every pair is checked before it ships.</p>
+            </div>
+            <div>
+              <i></i>
+              <h3>Secure payments</h3>
+              <p>Pay through a trusted, encrypted gateway.</p>
+            </div>
+            <div>
+              <i></i>
+              <h3>Fast, reliable shipping</h3>
+              <p>Tracked delivery from checkout to your door.</p>
+            </div>
+            <div>
+              <i></i>
+              <h3>Hassle-free returns</h3>
+              <p>A simple return process. Details on the Returns page.</p>
+            </div>
+          </div>
+          <p class="note">
+            Confirm each promise matches your actual policies before launch.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="promo">
+            <h2>Exclusive deals on selected pairs.</h2>
+            <p>
+              Limited-time prices on sneakers marked Sale. When they’re gone,
+              they’re gone.
+            </p>
+            <a class="btn" href="#shop" data-cat="sale">Shop the sale</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="wrap">
+          <h2 class="t">What customers say</h2>
+          <div class="rev">
+            <blockquote>
+              <div class="st" aria-label="5 stars">★★★★★</div>
+              <p>Sample review. Replace with a real customer quote.</p>
+              <cite>Customer name</cite>
+            </blockquote>
+            <blockquote>
+              <div class="st" aria-label="5 stars">★★★★★</div>
+              <p>Sample review. Replace with a real customer quote.</p>
+              <cite>Customer name</cite>
+            </blockquote>
+            <blockquote>
+              <div class="st" aria-label="4 stars">★★★★☆</div>
+              <p>Sample review. Replace with a real customer quote.</p>
+              <cite>Customer name</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="nlbox">
+            <h2>STAY AHEAD OF THE GAME.</h2>
+            <p>
+              New releases, exclusive deals and sneaker updates, straight to
+              your inbox.
+            </p>
+            <form class="nl" id="nl" novalidate>
+              <label for="em" style="position: absolute; left: -999px"
+                >Email address</label
+              >
+              <input
+                id="em"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                aria-describedby="nerr"
+              />
+              <button class="btn" type="submit">Subscribe</button>
+              <div id="nerr" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="fg">
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#" data-soon="About page is next">About Us</a></li>
+              <li>
+                <a href="#" data-soon="Contact page is next">Contact Us</a>
+              </li>
+              <li><a href="#" data-soon="FAQ page is next">FAQs</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Help</h4>
+            <ul>
+              <li>
+                <a href="#" data-soon="Shipping page is next"
+                  >Shipping and Delivery</a
+                >
+              </li>
+              <li>
+                <a href="#" data-soon="Returns page is next"
+                  >Returns and Refunds</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li>
+                <a href="#" data-soon="Privacy page is next">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="#" data-soon="Terms page is next"
+                  >Terms and Conditions</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Follow</h4>
+            <ul>
+              <li>
+                <a href="#" data-soon="Add your Instagram URL">Instagram</a>
+              </li>
+              <li><a href="#" data-soon="Add your TikTok URL">TikTok</a></li>
+              <li>
+                <a href="#" data-soon="Add your Facebook URL">Facebook</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="fine">
+          Payment method icons appear here once a payment gateway is connected.
+          © Drop Step.
+        </p>
+      </div>
+    </footer>
+
+    <div id="ov"></div>
+    <aside id="drawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="dh">
+        <h2>Your cart</h2>
+        <button class="ico" id="cx" aria-label="Close cart">✕</button>
+      </div>
+      <div id="lines"></div>
+      <div class="df">
+        <p class="cartmsg" id="cartmsg" role="status"></p>
+        <div><span>Subtotal</span><span id="sub">$0.00</span></div>
+        <div><span>Shipping</span><span id="shp">$0.00</span></div>
+        <p class="freeship" id="freeship"></p>
+        <div class="tot"><span>Total</span><span id="tot">$0.00</span></div>
+        <button class="btn p" id="co">Checkout</button>
+      </div>
+    </aside>
+    <dialog id="pd" aria-labelledby="pd-title">
+      <button class="ico x" data-close aria-label="Close">✕</button>
+      <div id="pd-body"></div>
+    </dialog>
+
+    <dialog id="ck" aria-labelledby="ck-title">
+      <button class="ico x" data-close aria-label="Close checkout">✕</button>
+      <div id="ck-body"></div>
+    </dialog>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <script src="/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

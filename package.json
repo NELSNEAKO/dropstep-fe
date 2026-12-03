@@ -1,0 +1,13 @@
+{
+  "name": "dropstep-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Drop Step storefront and admin panel (static files, no build step)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node dev-server.js"
+  }
+}
