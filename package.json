@@ -1,13 +1,27 @@
 {
   "name": "dropstep-frontend",
   "private": true,
-  "version": "1.0.0",
-  "description": "Drop Step storefront and admin panel (static files, no build step)",
+  "version": "2.0.0",
+  "description": "Drop Step storefront and admin panel (Vue 3 + Vite)",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19"
   },
   "scripts": {
-    "dev": "node dev-server.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pinia": "^3.0.4",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^7.3.8"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
