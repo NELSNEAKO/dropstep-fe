@@ -54,17 +54,11 @@ The dev server forwards `/api` and `/uploads` to `http://localhost:4000` (change
 Build command `npm run build`, output directory `dist`. Because the store uses normal URLs like
 `/p/drift-90`, the host must send unknown paths to `index.html`.
 
-Vercel (`vercel.json`):
-
-```json
-{
-  "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-BACKEND/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://YOUR-BACKEND/uploads/:path*" },
-    { "source": "/((?!admin/|assets/).*)", "destination": "/index.html" }
-  ]
-}
-```
+**Vercel:** `vercel.json` is in this repo. Before the first deploy, replace
+`YOUR-RENDER-SERVICE.onrender.com` (two places) with your Render backend's address. It forwards
+`/api` and `/uploads` to the backend and sends store links like `/p/drift-90` to `index.html`.
+Leave `VITE_API_URL` empty. On the backend set `CLIENT_ORIGINS` to this site's address and
+`TRUST_PROXY=2`.
 
 Netlify (`public/_redirects`):
 
